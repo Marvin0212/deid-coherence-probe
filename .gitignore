@@ -1,0 +1,13 @@
+# corpus variants: clinical text is never committed
+corpus/
+orig/
+entity/
+fictive/
+X/
+
+# python
+__pycache__/
+*.pyc
+
+# plots and other outputs
+*.png
